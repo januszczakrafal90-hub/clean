@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Cleaning Services</title>
+<meta name="description" content="Professional cleaning services: offices, apartments, houses. Get a free quote online.">
+<link rel="icon" href="majk.jpg" type="image/png"> <!-- favicon -->
+
+<style>
+:root {
+  --blue: #2563eb;
+  --green: #16a34a;
+  --text: #1f2937;
+  --light: #f8fafc;
+  --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: var(--text);
+}
+
+/* ===== HEADER ===== */
+header {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 15px 30px;
+  display: flex;
+  align-items: center; 
+  gap: 20px;
+}
+
+.logo {
+  height: 90px;
+  border-radius: 8px;
+}
+
+header strong {
+  font-size: 1.2rem;
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 120px 20px 60px 20px;
+  text-align: center;
+}
+.hero h1 { font-size: 2.8rem; }
+.hero span { color: var(--blue); }
+.hero p { color: #6b7280; }
+.btn {
+  margin-top: 20px;
+  background: var(--green);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ===== SERVICES ===== */
+.services {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+}
+.card {
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card h3 { color: var(--blue); }
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ===== CALCULATOR ===== */
+.calc-section {
+  background: var(--light);
+  padding: 60px 20px;
+}
+.calculator {
+  max-width: 520px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+.calculator h2 { text-align: center; color: var(--blue); }
+.calculator label { margin-top: 15px; display: block; font-weight: bold; }
+.calculator select, .calculator input {
+  width: 100%; padding: 10px; margin-top: 5px;
+}
+.price { margin-top: 20px; text-align: center; }
+.price span { font-size: 2rem; color: var(--green); }
+
+/* ===== CONTACT FORM ===== */
+.contact {
+  padding: 60px 20px;
+  background: white;
+  text-align: center;
+}
+.contact h2 { color: var(--blue); margin-bottom: 15px; }
+.form {
+  max-width: 600px;
+  margin: auto;
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 12px;
+}
+.form label { display: block; margin-top: 12px; font-weight: bold; }
+.form input, .form textarea {
+  width: 100%; padding: 10px; margin-top: 5px; border-radius: 6px; border: 1px solid var(--border);
+}
+.form textarea { height: 120px; resize: vertical; }
+.form button {
+  margin-top: 20px;
+  width: 100%;
+  background: var(--green);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ===== MAP ===== */
+.map-container {
+  margin-top: 30px;
+  text-align: center;
+}
+.map-container iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: var(--light);
+  padding: 20px;
+  text-align: center;
+  color: #6b7280;
+}
+.social-icons {
+  margin-top: 10px;
+}
+.social-icons a {
+  margin: 0 8px;
+  color: var(--blue);
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.2s;
+}
+.social-icons a:hover { color: var(--green); }
+
+/* ===== RESPONSIVE ===== */
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  header strong { font-size: 1rem; }
+  .logo { height: 70px; }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <img src="majk.jpg" class="logo" alt="Company logo">
+  <strong>Cleaning Services</strong>
+</header>
+
+<section class="hero">
+  <h1>Professional <span>Cleaning Services</span></h1>
+  <p>Offices • Apartments • Houses</p>
+  <a href="#calculator" class="btn">Get a free quote</a>
+</section>
+
+<section class="services">
+  <div class="card"><h3>Office Cleaning</h3><p>Professional office cleaning services.</p></div>
+  <div class="card"><h3>Apartment Cleaning</h3><p>Deep and standard apartment cleaning.</p></div>
+  <div class="card"><h3>House Cleaning</h3><p>Complete house cleaning for private clients.</p></div>
+</section>
+
+<section id="calculator" class="calc-section">
+  <div class="calculator">
+    <h2>Price Calculator</h2>
+
+    <label>Pricing method</label>
+    <select id="mode">
+      <option value="hour">Hourly rate</option>
+      <option value="meter">Per square meter</option>
+    </select>
+
+    <label>Number of hours</label>
+    <input type="number" id="hours" value="2">
+
+    <label>Area (m²)</label>
+    <input type="number" id="meters" value="50">
+
+    <div class="price">Estimated price: <span id="price">0 €</span></div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact form</h2>
+<p class="demo-info">
+  Demo version- contact form and integrations require user configuration.
+</p>
+  <!-- Formspree form -->
+  <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Name</label>
+    <input type="text" name="name" placeholder="Your name" required>
+
+    <label>Email</label>
+    <input type="email" name="_replyto" placeholder="your@email.com" required>
+
+    <label>Phone</label>
+    <input type="text" name="phone" placeholder="+44 000 000 000">
+
+    <label>Message</label>
+    <textarea name="message" placeholder="Describe your cleaning needs..." required></textarea>
+
+    <button type="submit">Send message</button>
+  </form>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19864.755803764144!2d-0.20573699493996444!3d51.50735012549332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b3337c63cf3%3A0x2e7258cfe228fab9!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1700000000000"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<footer>
+  © 2026 One-person Cleaning Business
+  <div class="social-icons">
+    <a href="#" target="_blank">LinkedIn</a>
+    <a href="#" target="_blank">Instagram</a>
+    <a href="#" target="_blank">Facebook</a>
+  </div>
+</footer>
+
+<script>
+const mode = document.getElementById("mode");
+const hours = document.getElementById("hours");
+const meters = document.getElementById("meters");
+const price = document.getElementById("price");
+
+function calculate() {
+  let total = 0;
+  if (mode.value === "hour") {
+    total = hours.value * 25;
+  } else {
+    total = meters.value * 2.5;
+  }
+  price.textContent = total + " €";
+}
+
+mode.addEventListener("change", calculate);
+hours.addEventListener("input", calculate);
+meters.addEventListener("input", calculate);
+
+calculate();
+</script>
+
+</body>
+</html>
